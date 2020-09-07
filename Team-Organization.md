@@ -1,5 +1,3 @@
-Team Organization
-
 Questions Answered:
 
 2)
